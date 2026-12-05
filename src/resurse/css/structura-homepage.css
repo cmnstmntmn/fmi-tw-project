@@ -1,0 +1,76 @@
+/* Clase folosite exclusiv pentru hompage */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    grid-template-areas:
+        "s1"
+        "s8"
+        "s3"
+        "s2"
+        "s4"
+        "s5"
+        "s6"
+        "s7";
+}
+
+main > section {
+    padding: var(--space-lg);
+}
+
+#produse-si-recenzii {
+    grid-area: s1;
+}
+
+#s2-tabel-marimi {
+    grid-area: s2;
+}
+
+#s3-calendar {
+    grid-area: s3;
+}
+
+#s4-brand {
+    grid-area: s4;
+}
+
+#s5-vizitatori {
+    grid-area: s5;
+}
+
+#s6-contul-meu {
+    grid-area: s6;
+}
+
+#s7-cifre {
+    grid-area: s7;
+}
+
+#s8-beneficii {
+    grid-area: s8;
+    background: var(--color-surface);
+}
+
+@media (min-width: 700px) {
+    main {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "s1 s1"
+            "s8 s8"
+            "s3 s4"
+            "s2 s2"
+            "s5 s6"
+            "s7 s7";
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "s1 s1 s1 s1"
+            "s8 s8 s8 s8"
+            "s3 s2 s2 s4"
+            "s5 s6 s7 s7";
+    }
+}

@@ -1,0 +1,31 @@
+/* Clase folosite pentru structura generala a site-ului*/
+.wrapper {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: var(--container-padding);
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.gap {
+    gap: var(--grid-gap);
+}
+
+.text-accent {
+    color: var(--color-accent);
+}
+
+.mt-xl {
+    margin-top: var(--space-xl);
+}
+
+.hidden {
+    display: none;
+}

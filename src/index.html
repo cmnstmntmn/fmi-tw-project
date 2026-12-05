@@ -19,7 +19,7 @@
         />
         <meta
             name="theme-color"
-            content="#141824"
+            content="#10131c"
             media="(prefers-color-scheme: dark)"
         />
         <meta name="msapplication-TileColor" content="#ffffff" />
@@ -37,32 +37,71 @@
             href="/resurse/ico/apple-touch-icon.png"
         />
         <link rel="manifest" href="/resurse/ico/site.webmanifest" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="resurse/css/base.css" />
+        <link rel="stylesheet" href="resurse/css/structura.css" />
+        <link rel="stylesheet" href="resurse/css/structura-homepage.css" />
+        <link rel="stylesheet" href="resurse/css/componente.css" />
+        <link rel="stylesheet" href="resurse/css/produse.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+            integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
         <title>Oi, mate! - tricotat la gura sobei</title>
     </head>
     <body>
-        <header id="start">
-            <div>
-                <p>
-                    <strong>Program de sarbatori:</strong>
-                    Atelierul este inchis in perioada
-                    <time datetime="2026-12-24">24 decembrie</time> -
-                    <time datetime="2027-01-03">3 ianuarie</time>. Va dorim
-                    sarbatori calduroase!
-                </p>
+        <header>
+            <div class="wrapper">
+                <div class="toast">
+                    <p>
+                        <strong>Program de sarbatori:</strong>
+                        Atelierul este inchis in perioada
+                        <time datetime="2026-12-24">24 decembrie</time> -
+                        <time datetime="2027-01-03">3 ianuarie</time>. Va dorim
+                        sarbatori calduroase!
+                    </p>
+                </div>
             </div>
 
-            <hgroup>
-                <h1>
+            <nav class="wrapper">
+                <!--Logo-->
+                <h1 class="logo">
                     <a href="/" title="Oi, mate!">
                         <img src="resurse/ico/favicon.svg" alt="Oi, mate!" />
-                        <span>Oi, mate!</span>
+                        <span class="sm-hidden">
+                            Oi, mate!<br />
+                            <small>tricotat la gura sobei</small>
+                        </span>
                     </a>
                 </h1>
-                <p>tricotat la gura sobei</p>
-            </hgroup>
 
-            <nav>
-                <ul>
+                <!--Pagini continut produse-->
+                <label id="hamburger" for="ch-menu">
+                    <svg
+                        class="icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 64 64"
+                    >
+                        <path
+                            fill="currentColor"
+                            d="M60 8H4v8h56zM44 28H4v8h40zM28 48H4v8h24z"
+                        />
+                    </svg>
+                </label>
+                <input type="checkbox" id="ch-menu" />
+                <ul class="meniu">
                     <li>
                         <a href="/" title="Acasa">Acasa</a>
                         <ul>
@@ -78,16 +117,18 @@
                                 >
                             </li>
                             <li>
-                                <a href="#2-tabel-marimi" title="Tabel marimi"
+                                <a href="#s2-tabel-marimi" title="Tabel marimi"
                                     >Tabel marimi</a
                                 >
                             </li>
                             <li>
-                                <a href="#3-calendar" title="Calendar"
+                                <a href="#s3-calendar" title="Calendar"
                                     >Calendar</a
                                 >
                             </li>
-                            <li><a href="#7-cifre">Atelierul in cifre</a></li>
+                            <li>
+                                <a href="#s7-cifre">Atelierul in cifre</a>
+                            </li>
                         </ul>
                     </li>
                     <li>
@@ -166,25 +207,32 @@
                                     Paturi
                                 </a>
                             </li>
+                            <li>
+                                <a href="/despre" title="Despre">Despre</a>
+                            </li>
                         </ul>
                     </li>
+                </ul>
+
+                <!--Membri site-->
+                <ul class="meniu">
                     <li>
                         <a href="/membri" title="Membri">Membri</a>
                     </li>
                     <li>
-                        <a href="/despre" title="Membri">Despre</a>
+                        <a href="/cos" title="Cos de cumparaturi">Cos</a>
                     </li>
                 </ul>
             </nav>
         </header>
-        <main>
+        <main id="start">
             <!-- Sectiuni cf. cerintelor individuale: -->
-            <section id="produse-si-recenzii">
-                <h2>Colecția noastră</h2>
+            <section id="produse-si-recenzii" class="wrapper">
+                <h2 class="titlu">Colectia noastră</h2>
 
-                <section id="sales">
-                    <h3>Sales</h3>
-                    <ul>
+                <section id="sales" class="mt-xl">
+                    <h3 class="subtitlu">Sales</h3>
+                    <ul class="grid-produse mt-xl">
                         <!-- Produs 1 -->
                         <li>
                             <article>
@@ -332,6 +380,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -343,6 +392,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 2"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -411,6 +461,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: plum"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -422,6 +473,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 2"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -490,6 +542,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -503,9 +556,9 @@
                     </ul>
                 </section>
 
-                <section id="noutati">
-                    <h3>Noutăți</h3>
-                    <ul>
+                <section id="noutati" class="mt-xl">
+                    <h3 class="subtitlu">Noutăți</h3>
+                    <ul class="grid-produse mt-xl">
                         <!-- Produs 1 -->
                         <li>
                             <article>
@@ -557,6 +610,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: beige"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -568,6 +622,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 2"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -630,6 +685,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -641,6 +697,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 2"
+                                            style="background: navy"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -703,6 +760,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -714,6 +772,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 2"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -779,6 +838,7 @@
                                         <a
                                             href="#"
                                             title="Denumire produs - culoare 1"
+                                            style="background: palevioletred"
                                         >
                                             <span
                                                 >Denumire produs - culoare
@@ -792,13 +852,13 @@
                     </ul>
                 </section>
 
-                <section id="recenzii">
+                <section id="recenzii" class="mt-xl">
                     <hgroup>
-                        <h3>Recenzii</h3>
+                        <h3 class="titlu">Recenzii</h3>
                         <p>710 recenzii</p>
                     </hgroup>
 
-                    <ul>
+                    <ul class="flex gap">
                         <li>
                             <figure>
                                 <blockquote>
@@ -881,7 +941,7 @@
             </section>
 
             <!--Important! Va aparea pe randul 3, pozitia 2-->
-            <section id="2-tabel-marimi">
+            <section id="s2-tabel-marimi">
                 <h2>Tabel marimi</h2>
                 <table>
                     <caption>
@@ -938,7 +998,7 @@
             </section>
 
             <!--Important! Va aparea pe randul 3, pozitia 1-->
-            <section id="3-calendar">
+            <section id="s3-calendar">
                 <h2>Calendarul atelierului</h2>
                 <ol>
                     <li>
@@ -991,7 +1051,7 @@
             </section>
 
             <!--Important! Va aparea pe randul 3, positia 3-->
-            <section id="4-brand">
+            <section id="s4-brand">
                 <h2>Beneficii cu care te imbratisam</h2>
                 <dl>
                     <dt>Fire premium naturale</dt>
@@ -1014,7 +1074,9 @@
                         Produse autentice in <b>serie limitata</b>, pana la 100
                         bucati.
                     </dd>
-                    <dt>Produs cu <b>&hearts;</b> in Romania</dt>
+                    <dt>
+                        Produs cu <b class="text-accent">&hearts;</b> in Romania
+                    </dt>
                     <dd>Design si productie realizate cu drag in Romania</dd>
                     <dt>Produse tricotate <i>3D</i></dt>
                     <dd>
@@ -1025,20 +1087,20 @@
             </section>
 
             <!--Apar in ordine, pe randul 4-->
-            <section id="5-vizitatori">
+            <section id="s5-vizitatori">
                 <h2>Vizitatori</h2>
                 <ul>
                     <li><b>4</b> vizitatori acum online</li>
                 </ul>
             </section>
-            <section id="6-contul-meu">
+            <section id="s6-contul-meu">
                 <h2>Contul meu</h2>
                 <ul>
                     <li>Comenzi: <b>0</b></li>
                     <li>Favorite: <b>3</b></li>
                 </ul>
             </section>
-            <section id="7-cifre">
+            <section id="s7-cifre">
                 <h2>Atelierul in cifre</h2>
                 WIP .. ma gandesc sa adaug un pie chart d3.js cu afisarea
                 tipurilor de fibre utilizate 30% - lana merinos, 25% - casmir,
@@ -1050,100 +1112,121 @@
                 </p>
             </section>
             <!--Important! Va aparea pe randul 2-->
-            <section id="8-beneficii">
-                <h2>Beneficii</h2>
-                <ul>
-                    <li><b>Transport gratuit</b> La toate comenzile</li>
+            <section id="s8-beneficii">
+                <h2 class="hidden">Beneficii</h2>
+                <ul class="wrapper">
                     <li>
-                        <b>Plata securizata</b> Platesti in siguranta cu orice
-                        card
+                        <i class="fa-solid fa-truck"></i>
+                        <b>Transport gratuit</b>
+                        La toate comenzile
                     </li>
                     <li>
-                        <b>Sustenabil</b> Producem cu responsabilitate in serie
-                        limitata
+                        <i class="fa-solid fa-credit-card"></i>
+                        <b>Plata securizata</b>
+                        Platesti in siguranta cu orice card
                     </li>
-                    <li><b>Retur usor</b> 14 zile sa te razgandesti</li>
+                    <li>
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        <b>Sustenabil</b>
+                        Producem cu responsabilitate in serie limitata
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-box"></i>
+                        <b>Retur usor</b>
+                        14 zile sa te razgandesti
+                    </li>
                 </ul>
             </section>
         </main>
         <footer>
-            <div>
-                <a href="/" title="Oi, mate!">
-                    <img src="resurse/ico/favicon.svg" alt="Oi, mate!" />
-                    <span>Oi, mate!</span>
-                </a>
+            <div class="wrapper flex">
+                <div>
+                    <a href="/" title="Oi, mate!">
+                        <img src="resurse/ico/favicon.svg" alt="Oi, mate!" />
+                    </a>
+                </div>
+                <section>
+                    <h2>Sectiuni</h2>
+                    <ul>
+                        <li>
+                            <a href="/" title="Pagina principala"
+                                >Pagina principala</a
+                            >
+                        </li>
+                        <li>
+                            <a href="/cont" title="Contul meu">Contul meu</a>
+                        </li>
+                        <li>
+                            <a
+                                href="resurse/ico/web-app-manifest-512x512.png"
+                                download="poza_descarcata.png"
+                                title="Descarca press kit"
+                                >Descarca Press Kit</a
+                            >
+                        </li>
+                    </ul>
+                </section>
+                <section>
+                    <h2>Contacteaza-ne</h2>
+                    <address>
+                        <p>
+                            Telefon: <a href="tel:+40700000000">0700 000 000</a>
+                        </p>
+
+                        <p>
+                            Adresa:
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&query=Facultatea+de+Matematica+si+Informatica+Bucuresti"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Strada Firului, nr. 12,<br />
+                                Sector 1, Bucuresti<br />
+                                Romania
+                            </a>
+                        </p>
+
+                        <p>
+                            E-mail:
+                            <a href="mailto:contact@example.com"
+                                >contact@example.com</a
+                            >
+                        </p>
+
+                        <p>
+                            <a
+                                href="https://wa.me/40700000000"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Scrie-ne pe WhatsApp
+                            </a>
+                        </p>
+                    </address>
+                </section>
+
+                <p>
+                    <small>
+                        &copy; 2026 Oi, Mate! - Toate drepturile rezervate.
+                        Pagina creata la
+                        <time datetime="2026-12-05">5 decembrie 2026</time>.
+                        Sheep by Taras Makar from
+                        <a
+                            href="https://thenounproject.com/icon/sheep-6472/"
+                            target="_blank"
+                            title="Sheep Icons"
+                            >Noun Project</a
+                        >
+                        (CC BY 3.0)
+                    </small>
+                </p>
+                <a
+                    href="#start"
+                    class="back-home"
+                    title="Salt la inceputul paginii"
+                    >&#129081;</a
+                >
             </div>
-            <section>
-                <h2>Sectiuni</h2>
-                <ul>
-                    <li>
-                        <a href="/" title="Pagina principala"
-                            >Pagina principala</a
-                        >
-                    </li>
-                    <li><a href="/cont" title="Contul meu">Contul meu</a></li>
-                    <li>
-                        <a
-                            href="resurse/ico/web-app-manifest-512x512.png"
-                            download="poza_descarcata.png"
-                            title="Descarca press kit"
-                            >Descarca Press Kit</a
-                        >
-                    </li>
-                </ul>
-            </section>
-            <section>
-                <h2>Contacteaza-ne</h2>
-                <address>
-                    <p>Telefon: <a href="tel:+40700000000">0700 000 000</a></p>
-
-                    <p>
-                        Adresa:
-                        <a
-                            href="https://www.google.com/maps/search/?api=1&query=Facultatea+de+Matematica+si+Informatica+Bucuresti"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Strada Firului, nr. 12,<br />
-                            Sector 1, Bucuresti<br />
-                            Romania
-                        </a>
-                    </p>
-
-                    <p>
-                        E-mail:
-                        <a href="mailto:contact@example.com"
-                            >contact@example.com</a
-                        >
-                    </p>
-
-                    <p>
-                        <a
-                            href="https://wa.me/40700000000"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Scrie-ne pe WhatsApp
-                        </a>
-                    </p>
-                </address>
-            </section>
-            <p>
-                <small>
-                    &copy; 2026 Oi, Mate! - Toate drepturile rezervate. Pagina
-                    creata la
-                    <time datetime="2026-12-05">5 decembrie 2026</time>. Sheep
-                    by Taras Makar from
-                    <a
-                        href="https://thenounproject.com/icon/sheep-6472/"
-                        target="_blank"
-                        title="Sheep Icons"
-                        >Noun Project</a
-                    >
-                    (CC BY 3.0)
-                </small>
-            </p>
-            <a href="#start" title="Salt la inceputul paginii">&#129081;</a>
         </footer>
     </body>
 </html>
