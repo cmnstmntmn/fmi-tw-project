@@ -1,0 +1,74 @@
+.disclaimer {
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    border: inset 4px #000;
+}
+
+img,
+picture,
+figure,
+iframe,
+video,
+#hamburger,
+.back-home {
+    display: none;
+}
+
+main {
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 {
+    text-align: center;
+    /*width: 100%;*/
+}
+
+nav ul {
+    display: block;
+}
+
+nav ul ul {
+    display: none;
+}
+
+nav {
+    break-after: page;
+    page-break-after: always;
+}
+
+footer {
+    break-before: page;
+    page-break-before: always;
+}
+
+.watermark {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 4cm;
+    height: 1cm;
+    font-weight: bold;
+    text-align: center;
+    border: solid 3px black;
+    border-radius: 4px;
+    line-height: 1;
+    opacity: 0.4;
+}
+
+@page :left {
+    margin-left: 3cm;
+    margin-right: 1cm;
+}
+
+@page :right {
+    margin-left: 1cm;
+    margin-right: 3cm;
+}

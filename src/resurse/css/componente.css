@@ -155,12 +155,18 @@ table tfoot td {
 
 .back-home {
     position: fixed;
-    bottom: var(--space-2xl);
+    bottom: 0;
     right: var(--space-2xl);
     padding: 0 var(--space-sm);
     background-color: var(--color-surface);
+    box-shadow: inset 0 0 10px 5px rgba(0, 0, 0, 0.2);
     color: var(--color-text);
-    border: 1px solid var(--color-border);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+
+.watermark {
+    display: none;
 }
 
 @media (min-width: 1024px) {
@@ -186,6 +192,26 @@ table tfoot td {
             li:hover > ul,
             li:focus-within > ul {
                 display: flex;
+            }
+
+            li > ul li {
+                text-align: left;
+                overflow: hidden;
+                padding-left: var(--space-lg);
+            }
+
+            li > ul li::before {
+                content: "⟶";
+                position: absolute;
+                left: 0;
+                transform: translateX(-100%);
+                opacity: 0;
+                transition: all 250ms ease;
+            }
+
+            li > ul li:hover::before {
+                transform: translateX(0);
+                opacity: 1;
             }
 
             /*ascundem iconita de home*/
