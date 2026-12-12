@@ -26,6 +26,14 @@
     margin-top: var(--space-xl);
 }
 
+.mb-xl {
+    margin-bottom: var(--space-xl);
+}
+
+.my-xl {
+    margin: var(--space-xl) auto;
+}
+
 .hidden {
     display: none;
 }

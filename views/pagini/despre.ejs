@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <%- include('../fragmente/head.ejs',  {
+      titlu: 'Despre'
+    }) %>
+</head>
+<body>
+    <%- include('../fragmente/header.ejs') %>
+
+    <main id="start" class="my-xl">
+        <div class="wrapper center">
+            <h2 class="titlu mb-xl">Despre</h2>
+            <article class="despre">
+                <picture>
+                    <source
+                        media="(min-width: 1200px)"
+                        srcset="
+                            https://placehold.co/480x360/f2f2f2/141824?text=Desktop+1x 1x,
+                            https://placehold.co/960x720/f2f2f2/141824?text=Desktop+2x 2x
+                        "
+                        width="480"
+                        height="360"
+                    />
+                    <source
+                        media="(min-width: 700px)"
+                        srcset="
+                            https://placehold.co/400x300/f2f2f2/141824?text=Tableta+1x 1x,
+                            https://placehold.co/800x600/f2f2f2/141824?text=Tableta+2x 2x
+                        "
+                        width="400"
+                        height="300"
+                    />
+                    <img
+                        src="https://placehold.co/400x300/f2f2f2/141824?text=Mobil+1x"
+                        srcset="
+                            https://placehold.co/400x300/f2f2f2/141824?text=Mobil+1x 1x,
+                            https://placehold.co/800x600/f2f2f2/141824?text=Mobil+2x 2x
+                        "
+                        width="400"
+                        height="300"
+                        alt="Povestea"
+                        title="Povestea"
+                        loading="lazy"
+                    />
+                </picture>
+                <div>
+                    <h3 class="subtitlu">Povestea</h3>
+                    <p class="mt-xl">
+                    <p>
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
+                    </p>
+                </div>
+            </article>
+            <article class="despre">
+                <picture>
+                    <source
+                        media="(min-width: 1200px)"
+                        srcset="
+                            https://placehold.co/480x360/f2f2f2/141824?text=Desktop+1x 1x,
+                            https://placehold.co/960x720/f2f2f2/141824?text=Desktop+2x 2x
+                        "
+                        width="480"
+                        height="360"
+                    />
+                    <source
+                        media="(min-width: 700px)"
+                        srcset="
+                            https://placehold.co/400x300/f2f2f2/141824?text=Tableta+1x 1x,
+                            https://placehold.co/800x600/f2f2f2/141824?text=Tableta+2x 2x
+                        "
+                        width="400"
+                        height="300"
+                    />
+                    <img
+                        src="https://placehold.co/400x300/f2f2f2/141824?text=Mobil+1x"
+                        srcset="
+                            https://placehold.co/400x300/f2f2f2/141824?text=Mobil+1x 1x,
+                            https://placehold.co/800x600/f2f2f2/141824?text=Mobil+2x 2x
+                        "
+                        width="400"
+                        height="300"
+                        alt="Echipa"
+                        title="Echipa"
+                        loading="lazy"
+                    />
+                </picture>
+                <div>
+                    <h3 class="subtitlu">Echipa</h3>
+                    <p class="mt-xl">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <%- include('../fragmente/footer.ejs') %>
+
+</body>
+</html>

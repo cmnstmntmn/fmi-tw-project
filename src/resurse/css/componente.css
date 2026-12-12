@@ -194,6 +194,10 @@ table caption {
     display: none;
 }
 
+.disclaimer {
+    display: none;
+}
+
 .container-iframe {
     display: flex;
     flex-direction: column;
@@ -242,6 +246,25 @@ table caption {
         flex-shrink: 1;
         border: inset 4px var(--color-accent);
     }
+}
+
+.center {
+    text-align: center;
+}
+
+article.despre {
+    display: flex;
+    flex-direction: column;
+    gap: var(--font-size-2xl);
+
+    picture {
+        border-radius: var(--space-sm);
+        overflow: hidden;
+    }
+}
+
+article.despre:not(:last-of-type) {
+    margin-bottom: var(--font-size-2xl);
 }
 
 @media (min-width: 1024px) {
@@ -335,6 +358,21 @@ table caption {
         iframe {
             width: 90%;
         }
+    }
+
+    article.despre {
+        flex-direction: row;
+        align-items: center;
+
+        picture {
+            width: 50%;
+            height: auto;
+            flex-shrink: 0;
+        }
+    }
+
+    article.despre:nth-of-type(even) picture {
+        order: 1;
     }
 
     footer {

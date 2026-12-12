@@ -1,0 +1,61 @@
+{
+  "cale_baza": "/resurse/imagini/erori",
+  "eroare_default": {
+    "titlu": "Eroare !!!",
+    "text": "A survenit o eroare.",
+    "imagine": "not-allowd-dog.svg"
+  },
+  "info_erori": [
+    {
+      "identificator": 404,
+      "status": true,
+      "titlu": "404 - N-am, bre!",
+      "text": "Nu-i pe serverul ăsta, sorry, caută în altă parte!",
+      "imagine": "not-found-wolf.svg"
+    },
+    {
+      "identificator": 403,
+      "status": true,
+      "titlu": "403 - Da, tu ce cauți aici?!!",
+      "text": "Ai greșit ruta. Stânga-împrejur și pa!",
+      "imagine": "not-allowd-dog.svg"
+    },
+    {
+      "identificator": 400,
+      "status": true,
+      "titlu": "400 - bad request",
+      "text": "Cerere gresita",
+      "imagine": "not-allowd-dog.svg"
+    },
+
+    {
+      "identificator": 1,
+      "status": false,
+      "titlu": "Site în lucru",
+      "text": "Muncim, muncim!",
+      "imagine": "not-allowd-dog.svg"
+    },
+
+    {
+      "identificator": 2,
+      "status": false,
+      "titlu": "Eroare baza date",
+      "text": "Reveniti mai tarziu!",
+      "imagine": "not-allowd-dog.svg"
+    },
+    {
+      "identificator": 3,
+      "status": false,
+      "titlu": "Date gresite",
+      "text": "Verificati datele",
+      "imagine": "not-allowd-dog.svg"
+    },
+    {
+      "identificator": 500,
+      "status": true,
+      "titlu": "Server error",
+      "text": "Revino mai tarziu",
+      "imagine": "not-allowd-dog.svg"
+    }
+  ]
+}

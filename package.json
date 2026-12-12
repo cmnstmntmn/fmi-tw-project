@@ -1,0 +1,30 @@
+{
+  "name": "tw-project",
+  "version": "1.0.0",
+  "description": "_Proiect Tehnologii Web_<br /> **Constantin Angheloiu**, An I, Grupa 2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cmnstmntmn/fmi-tw-project.git"
+  },
+  "keywords": [
+    "produse din lana",
+    "haine din lana",
+    "lana merinos",
+    "tricotaje",
+    "serie limitata"
+  ],
+  "author": "Angheloiu Constantin",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/cmnstmntmn/fmi-tw-project/issues"
+  },
+  "homepage": "https://github.com/cmnstmntmn/fmi-tw-project#readme",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}
