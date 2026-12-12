@@ -14,7 +14,7 @@
     --color-text-muted: light-dark(#666666, #999999);
     --color-border: light-dark(#e5e5e5, #262626);
     --color-accent: light-dark(#e01e00, #ff2300);
-    --color-on-accent: light-dark(#ffffff, #0a0a0a);
+    --color-on-accent: light-dark(#ffffff, #ffffff);
 
     /* Spatiere */
     --space-xs: 0.25rem;
