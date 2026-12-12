@@ -170,8 +170,6 @@ app.set("views", path.join(__dirname, "views"));
 app.use("/resurse", express.static(path.join(__dirname, "src/resurse")));
 
 app.get(["/", "/index", "/home"], (req, res) => {
-  console.log(req);
-
   res.render("pagini/index", {
     user: {
       ip: req.ip,

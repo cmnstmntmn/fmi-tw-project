@@ -15,6 +15,7 @@
     --color-border: light-dark(#e5e5e5, #262626);
     --color-accent: light-dark(#e01e00, #ff2300);
     --color-on-accent: light-dark(#ffffff, #ffffff);
+    --color-link-visited: light-dark(#cf604e, #dd7565);
 
     /* Spatiere */
     --space-xs: 0.25rem;

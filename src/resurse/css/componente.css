@@ -252,12 +252,17 @@ table caption {
     text-align: center;
 }
 
+video::cue {
+    color: var(--color-on-accent);
+}
+
 article.despre {
     display: flex;
     flex-direction: column;
     gap: var(--font-size-2xl);
 
-    picture {
+    picture,
+    video {
         border-radius: var(--space-sm);
         overflow: hidden;
     }
@@ -265,6 +270,51 @@ article.despre {
 
 article.despre:not(:last-of-type) {
     margin-bottom: var(--font-size-2xl);
+}
+
+main,
+footer {
+    a:not([target="ifr-video"]) {
+        color: var(--color-accent);
+        background-image: radial-gradient(
+            circle,
+            var(--color-border) 0%,
+            var(--color-border) 40%,
+            transparent 80%,
+            transparent 100%
+        );
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 0% 0%;
+
+        /* Tranziția lină la intrarea și ieșirea cursorului */
+        transition: background-size 0.4s ease;
+    }
+
+    a:not([target="ifr-video"]):hover {
+        background-size: 100% 100%;
+    }
+
+    a:visited {
+        color: var(--color-link-visited);
+    }
+
+    a:active {
+        border: solid 1px var(--color-border);
+    }
+
+    a[href^="http"]:not(.taburi-iframe a)::before {
+        content: "↪";
+        font-size: 1.5em;
+        margin-right: 0.25em;
+        transition: color 0.2s ease;
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    a[href^="http"]:hover::before {
+        color: var(--color-text);
+    }
 }
 
 @media (min-width: 1024px) {
@@ -364,14 +414,16 @@ article.despre:not(:last-of-type) {
         flex-direction: row;
         align-items: center;
 
-        picture {
+        picture,
+        video {
             width: 50%;
             height: auto;
             flex-shrink: 0;
         }
     }
 
-    article.despre:nth-of-type(even) picture {
+    article.despre:nth-of-type(even) picture,
+    article.despre:nth-of-type(even) video {
         order: 1;
     }
 

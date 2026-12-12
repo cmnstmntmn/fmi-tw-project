@@ -12,38 +12,29 @@
         <div class="wrapper center">
             <h2 class="titlu mb-xl">Despre</h2>
             <article class="despre">
-                <picture>
-                    <source
-                        media="(min-width: 1200px)"
-                        srcset="
-                            https://placehold.co/480x360/f2f2f2/141824?text=Desktop+1x 1x,
-                            https://placehold.co/960x720/f2f2f2/141824?text=Desktop+2x 2x
-                        "
-                        width="480"
-                        height="360"
+                <video
+                    class="video-prezentare"
+                    controls
+                    preload="none"
+                    poster="/resurse/video/video-prezentare-poster.png"
+                >
+                    <source src="/resurse/video/video-prezentare.mp4" type="video/mp4" />
+                    <source src="/resurse/video/video-prezentare.webm" type="video/webm" />
+
+                    <track
+                        default
+                        src="/resurse/video/subtitrari-ro.vtt"
+                        kind="captions"
+                        srclang="ro"
+                        label="Română"
                     />
-                    <source
-                        media="(min-width: 700px)"
-                        srcset="
-                            https://placehold.co/400x300/f2f2f2/141824?text=Tableta+1x 1x,
-                            https://placehold.co/800x600/f2f2f2/141824?text=Tableta+2x 2x
-                        "
-                        width="400"
-                        height="300"
+                    <track
+                        src="/resurse/video/subtitrari-en.vtt"
+                        kind="captions"
+                        srclang="en"
+                        label="English"
                     />
-                    <img
-                        src="https://placehold.co/400x300/f2f2f2/141824?text=Mobil+1x"
-                        srcset="
-                            https://placehold.co/400x300/f2f2f2/141824?text=Mobil+1x 1x,
-                            https://placehold.co/800x600/f2f2f2/141824?text=Mobil+2x 2x
-                        "
-                        width="400"
-                        height="300"
-                        alt="Povestea"
-                        title="Povestea"
-                        loading="lazy"
-                    />
-                </picture>
+                </video>
                 <div>
                     <h3 class="subtitlu">Povestea</h3>
                     <p class="mt-xl">
