@@ -195,7 +195,7 @@ table caption {
 }
 
 .disclaimer {
-    display: none;
+    text-align: center;
 }
 
 .container-iframe {
@@ -286,8 +286,6 @@ footer {
         background-position: center;
         background-repeat: no-repeat;
         background-size: 0% 0%;
-
-        /* Tranziția lină la intrarea și ieșirea cursorului */
         transition: background-size 0.4s ease;
     }
 
