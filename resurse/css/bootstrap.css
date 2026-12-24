@@ -1,0 +1,94 @@
+h1,
+h2,
+h3,
+h4 {
+  font-size: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.btn-primary,
+a.btn-primary {
+  --bs-btn-bg: var(--color-accent);
+  --bs-btn-border-color: var(--color-accent);
+  --bs-btn-color: #fff;
+  --bs-btn-hover-bg: var(--color-accent);
+  --bs-btn-hover-border-color: var(--color-accent);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--color-accent);
+  --bs-btn-active-border-color: var(--color-accent);
+  --bs-btn-active-color: #fff;
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+}
+.btn-primary:hover, .btn-primary:focus-visible,
+a.btn-primary:hover,
+a.btn-primary:focus-visible {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+.btn-primary:active, .btn-primary.active,
+a.btn-primary:active,
+a.btn-primary.active {
+  color: var(--bs-btn-active-color);
+  background-color: var(--bs-btn-active-bg);
+  border-color: var(--bs-btn-active-border-color);
+}
+
+.btn-outline-primary,
+a.btn-outline-primary {
+  --bs-btn-color: var(--color-accent);
+  --bs-btn-border-color: var(--color-accent);
+  --bs-btn-hover-bg: var(--color-accent);
+  --bs-btn-hover-border-color: var(--color-accent);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--color-accent);
+  --bs-btn-active-border-color: var(--color-accent);
+  --bs-btn-active-color: #fff;
+  color: var(--bs-btn-color);
+  border-color: var(--bs-btn-border-color);
+}
+.btn-outline-primary:hover, .btn-outline-primary:focus-visible,
+a.btn-outline-primary:hover,
+a.btn-outline-primary:focus-visible {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+.btn-outline-primary:active, .btn-outline-primary.active,
+a.btn-outline-primary:active,
+a.btn-outline-primary.active {
+  color: var(--bs-btn-active-color);
+  background-color: var(--bs-btn-active-bg);
+  border-color: var(--bs-btn-active-border-color);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.status-nou {
+  background-color: #1565c0;
+  color: #fff;
+}
+
+.status-oferta {
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.status-stoc-redus {
+  background-color: #b45309;
+  color: #fff;
+}

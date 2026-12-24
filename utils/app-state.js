@@ -2,6 +2,8 @@ const fs = require("fs");
 const path = require("path");
 const verificaErori = require("./verifica-erori");
 const initErori = require("./init-erori");
+const initImagini = require("./init-imagini");
+const { compileazaScss, watchScss } = require("./compileaza-sass");
 
 const obGlobal = {
   obErori: verificaErori(),
@@ -12,6 +14,18 @@ const obGlobal = {
 };
 
 initErori(obGlobal);
+initImagini(obGlobal);
+
+// -- compileaza sass
+vFisiere = fs.readdirSync(obGlobal.folderScss);
+for (let numeFis of vFisiere) {
+  if (path.extname(numeFis) == ".scss") {
+    compileazaScss(obGlobal, numeFis);
+  }
+}
+
+// -- watch sass changes
+watchScss(obGlobal);
 
 // -- creare directoare
 vect_foldere = ["temp", "logs", "backup", "fisiere_uploadate"];

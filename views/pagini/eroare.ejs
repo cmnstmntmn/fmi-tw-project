@@ -12,8 +12,13 @@
         <div class="wrapper center">
             <img src="<%= locals.imagine %>" alt="<%= locals.titlu %>" />
             <h2 class="titlu"><%= locals.titlu || "Eroare!" %></h2>
+
+            <hr />
+
             <p><%= locals.text || "A aparut o eroare, va rugam reincercati." %></p>
-<!--
+
+            <a href="/" title="Back home" class="btn-primary">Home</a>
+            <!--
         <pre>
             <%= JSON.stringify(locals, null, 2) %>
         </pre>-->

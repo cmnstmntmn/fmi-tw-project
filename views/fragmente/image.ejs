@@ -1,0 +1,55 @@
+<% const {
+  titlu,
+  descriere,
+  tag = null,
+  width = 300,
+  height = 400,
+  fisier_mediu,
+  fisier_mediu_2x,
+  fisier_mare,
+  fisier_mare_2x
+} = locals.imag || {} %>
+
+<figure>
+    <picture>
+        <source
+            media="(min-width: 1200px)"
+            srcset="
+                <%- fisier_mare %> 1x,
+                <%- fisier_mare_2x %> 2x
+            "
+            width="<%- width %>"
+            height="<%- height %>"
+        />
+        <source
+            media="(min-width: 700px)"
+            srcset="
+                <%- fisier_mediu %> 1x,
+                <%- fisier_mediu_2x %> 2x
+            "
+            width="<%- width %>"
+            height="<%- height %>"
+        />
+        <img
+            src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
+            srcset="
+                <%- fisier_mediu %> 1x,
+                <%- fisier_mediu_2x %> 2x
+            "
+            width="<%- width %>"
+            height="<%- height %>"
+            alt="<%- titlu %>"
+            title="<%- titlu %>"
+            loading="lazy"
+        />
+    </picture>
+    <figcaption>
+      <% if (!tag && descriere) { %>
+        <span><%= descriere %></span>
+      <% } %>
+
+      <% if (tag) { %>
+        <span class="status-pill status-oferta"><%= tag %></span>
+      <% } %>
+    </figcaption>
+</figure>

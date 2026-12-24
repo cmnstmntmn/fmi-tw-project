@@ -15,622 +15,132 @@
             <section id="sales" class="mt-xl">
                 <h3 class="subtitlu">Sales</h3>
                 <ul class="grid-produse mt-xl">
-                    <!-- Produs 1 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <!-- Desktop -->
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <!-- Tableta -->
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <!-- Mobil - default -->
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Pulover Lopapeysa"
-                                        title="Pulover Lopapeysa"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                                <figcaption>
-                                    <span>-15%</span>
-                                </figcaption>
-                            </figure>
+                    <% Array.from({ length: 4 }).forEach((_, pos) => { %>
+                        <li>
+                            <article>
+                                <%- include('../fragmente/image', { imag: {
+                                  titlu: "Titlu produs",
+                                  descriere: "Descriere produs",
+                                  tag: "-25%",
+                                  fisier_mediu: "https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x",
+                                  fisier_mediu_2x: "https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x",
+                                  fisier_mare: "https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x",
+                                  fisier_mare_2x: "https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x"
+                                } }) %>
 
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/pulover-lopapeysa-1"
-                                >
-                                    Pulover
-                                    <ruby lang="is"
-                                        >Lopapeysa<rp>(</rp
-                                        ><rt>lo-pa-pei-sa</rt
-                                        ><rp>)</rp></ruby
-                                    >
-                                    (model islandez)
-                                </a>
-                            </h4>
-                            <p>
-                                <s>800</s> <strong>599</strong>
-                                <sup>lei</sup>
-                            </p>
-
-                            <!-- Variante culoare -->
-                            <ul>
-                                <li>
+                                <h4>
                                     <a
-                                        href="#"
-                                        title="Pulover Lopapeysa - culoare 1"
+                                        href="/categorie/subcategorie/pulover-lopapeysa-1"
                                     >
-                                        <span
-                                            >Pulover Lopapeysa - culoare
-                                            1</span
+                                        Pulover
+                                        <ruby lang="is"
+                                            >Lopapeysa<rp>(</rp
+                                            ><rt>lo-pa-pei-sa</rt
+                                            ><rp>)</rp></ruby
                                         >
+                                        (model islandez)
                                     </a>
-                                </li>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Pulover Lopapeysa - culoare 2"
-                                    >
-                                        <span
-                                            >Pulover Lopapeysa - culoare
-                                            2</span
+                                </h4>
+                                <p>
+                                    <s>800</s> <strong>599</strong>
+                                    <sup>lei</sup>
+                                </p>
+
+                                <!-- Variante culoare -->
+                                <ul>
+                                    <li>
+                                        <a
+                                            href="#"
+                                            title="Pulover Lopapeysa - culoare 1"
+                                            style="background-color: plum;"
                                         >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
-
-                    <!-- Produs 2 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                                <figcaption>
-                                    <span>-28%</span>
-                                </figcaption>
-                            </figure>
-
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-2"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p>
-                                <s>970</s> <strong>700</strong>
-                                <sup>lei</sup>
-                            </p>
-
-                            <ul>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
+                                            <span
+                                                >Pulover Lopapeysa - culoare
+                                                1</span
+                                            >
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="#"
+                                            title="Pulover Lopapeysa - culoare 2",
+                                            style="background-color: palevioletred;"
                                         >
-                                    </a>
-                                </li>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 2"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            2</span
-                                        >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
-
-                    <!-- Produs 3 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                                <figcaption>
-                                    <span>-50%</span>
-                                </figcaption>
-                            </figure>
-
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-3"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p>
-                                <s>800</s> <strong>599</strong>
-                                <sup>lei</sup>
-                            </p>
-
-                            <ul>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: plum"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
-                                        >
-                                    </a>
-                                </li>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 2"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            2</span
-                                        >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
-
-                    <!-- Produs 4 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                                <figcaption>
-                                    <span>-30%</span>
-                                </figcaption>
-                            </figure>
-
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-4"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p>
-                                <s>800</s> <strong>599</strong>
-                                <sup>lei</sup>
-                            </p>
-
-                            <ul>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
-                                        >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
+                                            <span
+                                                >Pulover Lopapeysa - culoare
+                                                2</span
+                                            >
+                                        </a>
+                                    </li>
+                                </ul>
+                            </article>
+                        </li>
+                    <% }) %>
                 </ul>
             </section>
 
             <section id="noutati" class="mt-xl">
                 <h3 class="subtitlu">Noutăți</h3>
                 <ul class="grid-produse mt-xl">
-                    <!-- Produs 1 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                            </figure>
+                    <% Array.from({ length: 4 }).forEach((_, pos) => { %>
+                        <li>
+                            <article>
+                                <%- include('../fragmente/image', { imag: {
+                                  titlu: "Titlu produs",
+                                  fisier_mediu: "https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x",
+                                  fisier_mediu_2x: "https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x",
+                                  fisier_mare: "https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x",
+                                  fisier_mare_2x: "https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x"
+                                } }) %>
 
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-5"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p><strong>329</strong> <sup>lei</sup></p>
-
-                            <ul>
-                                <li>
+                                <h4>
                                     <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: beige"
+                                        href="/categorie/subcategorie/pulover-lopapeysa-1"
                                     >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
+                                        Pulover
+                                        <ruby lang="is"
+                                            >Lopapeysa<rp>(</rp
+                                            ><rt>lo-pa-pei-sa</rt
+                                            ><rp>)</rp></ruby
                                         >
+                                        (model islandez)
                                     </a>
-                                </li>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 2"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            2</span
+                                </h4>
+                                <p>
+                                    <s>800</s> <strong>599</strong>
+                                    <sup>lei</sup>
+                                </p>
+
+                                <!-- Variante culoare -->
+                                <ul>
+                                    <li>
+                                        <a
+                                            href="#"
+                                            title="Pulover Lopapeysa - culoare 1"
+                                            style="background-color: plum;"
                                         >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
-
-                    <!-- Produs 2 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                            </figure>
-
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-6"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p><strong>700</strong> <sup>lei</sup></p>
-
-                            <ul>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
+                                            <span
+                                                >Pulover Lopapeysa - culoare
+                                                1</span
+                                            >
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="#"
+                                            title="Pulover Lopapeysa - culoare 2",
+                                            style="background-color: palevioletred;"
                                         >
-                                    </a>
-                                </li>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 2"
-                                        style="background: navy"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            2</span
-                                        >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
-
-                    <!-- Produs 3 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                            </figure>
-
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-7"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p><strong>599</strong> <sup>lei</sup></p>
-
-                            <ul>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
-                                        >
-                                    </a>
-                                </li>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 2"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            2</span
-                                        >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
-
-                    <!-- Produs 4 -->
-                    <li>
-                        <article>
-                            <figure>
-                                <picture>
-                                    <source
-                                        media="(min-width: 1200px)"
-                                        srcset="
-                                            https://placehold.co/360x480/f2f2f2/141824?text=Desktop+1x 1x,
-                                            https://placehold.co/720x960/f2f2f2/141824?text=Desktop+2x 2x
-                                        "
-                                        width="360"
-                                        height="480"
-                                    />
-                                    <source
-                                        media="(min-width: 700px)"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Tableta+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Tableta+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                    />
-                                    <img
-                                        src="https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x"
-                                        srcset="
-                                            https://placehold.co/300x400/f2f2f2/141824?text=Mobil+1x 1x,
-                                            https://placehold.co/600x800/f2f2f2/141824?text=Mobil+2x 2x
-                                        "
-                                        width="300"
-                                        height="400"
-                                        alt="Denumire produs"
-                                        title="Denumire produs"
-                                        loading="lazy"
-                                    />
-                                </picture>
-                            </figure>
-
-                            <h4>
-                                <a
-                                    href="/categorie/subcategorie/nume-produs-8"
-                                    >Denumire produs</a
-                                >
-                            </h4>
-                            <p>
-                                <s>800</s> <strong>599</strong>
-                                <sup>lei</sup>
-                            </p>
-
-                            <ul>
-                                <li>
-                                    <a
-                                        href="#"
-                                        title="Denumire produs - culoare 1"
-                                        style="background: palevioletred"
-                                    >
-                                        <span
-                                            >Denumire produs - culoare
-                                            1</span
-                                        >
-                                    </a>
-                                </li>
-                            </ul>
-                        </article>
-                    </li>
+                                            <span
+                                                >Pulover Lopapeysa - culoare
+                                                2</span
+                                            >
+                                        </a>
+                                    </li>
+                                </ul>
+                            </article>
+                        </li>
+                    <% }) %>
                 </ul>
             </section>
 
@@ -720,6 +230,8 @@
                     </li>
                 </ul>
             </section>
+
+            <%- include('../fragmente/galerie.ejs', {}) %>
         </section>
 
         <!--Important! Va aparea pe randul 3, pozitia 2-->

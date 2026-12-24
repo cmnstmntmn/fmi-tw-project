@@ -7,13 +7,11 @@
         figure {
             position: relative;
 
+            /* am inlocuit cu  .status-pill .status-oferta */
             figcaption {
                 position: absolute;
                 top: var(--space-md);
                 right: var(--space-md);
-                padding: 0 var(--space-xs);
-                color: var(--color-on-accent);
-                background: var(--color-accent);
             }
 
             img {

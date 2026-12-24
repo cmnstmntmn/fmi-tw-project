@@ -1,15 +1,13 @@
 <header>
-    <div class="wrapper">
-        <div class="toast">
-            <p>
-                <strong>Program de sarbatori:</strong>
-                Atelierul este inchis in perioada
-                <time datetime="2026-12-24">24 decembrie</time> -
-                <time datetime="2027-01-03">3 ianuarie</time>. Va dorim
-                sarbatori calduroase!
-            </p>
-        </div>
-    </div>
+    <%- include('toast.ejs',  {
+      continut: `
+          <strong>Program de sarbatori:</strong>
+          Atelierul este inchis in perioada
+          <time datetime="2026-12-24">24 decembrie</time> -
+          <time datetime="2027-01-03">3 ianuarie</time>. Va dorim
+          sarbatori calduroase!
+      `
+    }) %>
 
     <nav class="wrapper">
         <!--Logo-->

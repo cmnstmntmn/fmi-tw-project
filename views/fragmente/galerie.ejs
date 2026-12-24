@@ -1,0 +1,19 @@
+<%
+  const imagini = locals.galerie || [];
+  const pozitiiGoale = new Set([4, 7]);
+  let idxImg = 0;
+%>
+
+<% if (imagini.length === 0) { %>
+  <p>Nu exista imagini.</p>
+<% } else { %>
+    <div class="galerie mt-xl">
+      <% Array.from({ length: 12 }).forEach((_, pos) => { %>
+        <% if (pozitiiGoale.has(pos)) { %>
+          <div class="gol"></div>
+        <% } else { %>
+          <%- include('./image.ejs', { imag: imagini[idxImg++] }) %>
+        <% } %>
+      <% }) %>
+    </div>
+<% } %>

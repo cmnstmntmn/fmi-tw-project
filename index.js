@@ -1,7 +1,9 @@
 const path = require("path");
 const express = require("express");
 const app = express();
+const obGlobal = require("./utils/app-state");
 const afisareEroare = require("./utils/afisare-eroare");
+const getGalerie = require("./utils/get-galerie");
 
 const PORT = 8080;
 
@@ -15,10 +17,13 @@ app.set("views", path.join(__dirname, "views"));
 app.use("/resurse", express.static(path.join(__dirname, "resurse")));
 
 app.get(["/", "/index", "/home"], (req, res) => {
+  const galerie = getGalerie(obGlobal);
+
   res.render("pagini/index", {
     user: {
       ip: req.ip,
     },
+    galerie,
   });
 });
 
